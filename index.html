@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圖書館尋寶｜王偉 4B455022</title>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<style>
+  body {font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; background:#f6f3fa;}
+  .score {font-size:56px; font-weight:bold; color:#ae00ff; line-height:1.1;}
+  .q {background:#fff; margin:24px 0; padding:8px 24px 24px; border-left:8px solid #4a148c;}
+  .q h2 {color:#4a148c; font-weight:bold;}
+  .q.miss {border-left-color:#9e9e9e;}
+  .q.miss h2 {color:#757575;}
+  .pts {float:right; font-size:20px; font-weight:bold; color:#ae00ff;}
+  .q.miss .pts {color:#757575;}
+  table.info td:first-child {width:110px; font-weight:bold; color:#4a148c; white-space:nowrap;}
+  .photos img {width:100%; max-width:360px; margin:6px 6px 0 0; border-radius:8px; vertical-align:top;}
+  .todo {color:#d50000; font-weight:bold;}
+</style>
+</head>
+<body>
+
+<!-- 開頭：班級、姓名、學號、得分 -->
+<header class="w3-container w3-center w3-padding-32" style="background:#2b0a3d;color:#fff">
+  <h1 style="font-weight:bold">圖書館尋寶</h1>
+  <p class="w3-large">班級：電商二甲　｜　姓名：王偉　｜　學號：4B455022</p>
+  <p class="w3-large">學號後兩碼 22（各類別題號 = 22 ÷ 題數的餘數）</p>
+</header>
+
+<div class="w3-content w3-padding" style="max-width:1000px">
+
+  <div class="q">
+    <h2>學習單</h2>
+    <div class="photos"><img src="img/sheet.jpg" alt="圖書館尋寶學習單" style="max-width:600px"></div>
+  </div>
+
+  <!-- 1 漫畫 -->
+  <div class="q">
+    <h2>1. 漫畫　第 1 題（22 ÷ 3 餘 1）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>ONE PIECE（海賊王／航海王）</td></tr>
+      <tr><td>索書號</td><td>947.41 7691 v.106</td></tr>
+      <tr><td>樓層／位置</td><td>11F 漫畫區</td></tr>
+    </table>
+    <div class="photos">
+      <img src="img/q1-1.jpg" alt="與 ONE PIECE 合照"><img src="img/q1-2.jpg" alt="ONE PIECE 書背索書號">
+    </div>
+  </div>
+
+  <!-- 2 小說 -->
+  <div class="q miss">
+    <h2>2. 小說　第 2 題（22 ÷ 4 餘 2）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>鬼地方（陳思宏）</td></tr>
+      <tr><td>索書號</td><td>863.57 7563</td></tr>
+      <tr><td>樓層／位置</td><td>10F 中文書區</td></tr>
+      <tr><td>結果</td><td>館藏系統顯示「仍在館內」，但書架上找不到（失蹤），只拍到同作者的《樓上的好人》（863.57 7563-3）和書架位置。</td></tr>
+    </table>
+    <div class="photos">
+      <img src="img/q2-1.jpg" alt="鬼地方館藏查詢"><img src="img/q2-2.jpg" alt="10F 中文書區書架"><img src="img/q2-3.jpg" alt="與樓上的好人合照">
+    </div>
+  </div>
+
+  <!-- 3 碩士論文 -->
+  <div class="q">
+    <h2>3. 碩士論文　第 1 題（22 ÷ 3 餘 1）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>論文名稱含：電子商務</td></tr>
+      <tr><td>論文</td><td>書名含「……對電子商務認知之比較」</td></tr>
+      <tr><td>索書號</td><td>TH 008M 1023 343401 2007</td></tr>
+      <tr><td>樓層／位置</td><td>11F 論文室</td></tr>
+    </table>
+    <div class="photos"><img src="img/q3-1.jpg" alt="與碩士論文合照"></div>
+  </div>
+
+  <!-- 4 中文書 -->
+  <div class="q">
+    <h2>4. 中文書　第 2 題（22 ÷ 5 餘 2）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>作者是「蔡康永」</td></tr>
+      <tr><td>書名</td><td>你願意，人生就會值得：蔡康永的情商課 3</td></tr>
+      <tr><td>索書號</td><td>電子書（airiti 電子書，臺北：如何，2024）</td></tr>
+    </table>
+    <div class="photos"><img src="img/q4-1.jpg" alt="蔡康永電子書館藏查詢"></div>
+  </div>
+
+  <!-- 5 原文書 -->
+  <div class="q">
+    <h2>5. 原文書籍　第 2 題（22 ÷ 4 餘 2）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>DATABASE</td></tr>
+      <tr><td>書名</td><td>Practical Entity Framework Core 10: database access for enterprise applications（Brian Gorman, Apress, 2025）</td></tr>
+      <tr><td>索書號</td><td>電子書（SpringerLink）</td></tr>
+    </table>
+    <div class="photos"><img src="img/q5-1.jpg" alt="DATABASE 原文電子書館藏查詢"></div>
+  </div>
+
+  <!-- 6 DVD -->
+  <div class="q">
+    <h2>6. DVD　第 4 題（22 ÷ 6 餘 4）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>飢餓遊戲</td></tr>
+      <tr><td>片名</td><td>飢餓遊戲 2：星火燎原</td></tr>
+      <tr><td>索書號</td><td>DVD 987.83 8832:2</td></tr>
+      <tr><td>樓層／位置</td><td>12F 家用版</td></tr>
+    </table>
+    <div class="photos">
+      <img src="img/q6-1.jpg" alt="與飢餓遊戲 DVD 合照"><img src="img/q6-2.jpg" alt="飢餓遊戲館藏查詢"><img src="img/q6-3.jpg" alt="飢餓遊戲館藏位置">
+    </div>
+  </div>
+
+  <!-- 7 電子期刊 -->
+  <div class="q">
+    <h2>7. 電子期刊　第 2 題（22 ÷ 4 餘 2）</h2>
+    <table class="w3-table info">
+      <tr><td>題目</td><td>Cheers 雜誌</td></tr>
+      <tr><td>索書號</td><td>494.35 0025 2002（紙本）</td></tr>
+      <tr><td>如何閱讀</td><td>透過 HyRead 電子雜誌線上閱讀（PDF）。</td></tr>
+      <tr><td>有何限制</td><td>《Cheers快樂工作人》雜誌於 2022 年 1 月停刊，之後沒有新的一期，只有不定期出版的特刊。</td></tr>
+      <tr><td>最近一期</td><td>2021 年 12 月　第 237 期</td></tr>
+      <tr><td>封面標題</td><td>人才，在哪裡？</td></tr>
+    </table>
+    <div class="photos"><img src="img/q7-1.jpg" alt="HyRead 電子雜誌 Cheers快樂工作人 第237期畫面" style="max-width:600px"></div>
+  </div>
+
+  <!-- 8 報紙 -->
+  <div class="q">
+    <h2>8. 報紙</h2>
+    <table class="w3-table info">
+      <tr><td>報紙名稱</td><td>中華日報</td></tr>
+      <tr><td>今日頭條</td><td>台股大怒神 瀉1926點</td></tr>
+      <tr><td>樓層</td><td>1F</td></tr>
+    </table>
+    <div class="photos"><img src="img/q8-1.jpg" alt="與中華日報合照"></div>
+  </div>
+
+  <!-- 9 桌遊 -->
+  <div class="q miss">
+    <h2>9. 桌遊</h2>
+    <p>圖書館已經沒有桌遊出借服務，因此無法作答。</p>
+  </div>
+
+  <!-- 10 電影 -->
+  <div class="q">
+    <h2>10. 電影</h2>
+    <table class="w3-table info">
+      <tr><td>如何借用影片坐在沙發區觀賞？</td><td>拿學生證到 12 樓櫃台借「公播版」影片，再到沙發區觀賞（大學生每次 1 件，限 3 小時）。</td></tr>
+      <tr><td>影片可以借回家看嗎？</td><td>可以，但只有「家用版」能借回家（大學生可借 5 件，借期 14 天）；「公播版」限館內欣賞，不能外借。</td></tr>
+    </table>
+    <div class="photos"><img src="img/q10-1.jpg" alt="沙發觀賞區"><img src="img/q10-2.jpg" alt="沙發觀賞區全景"></div>
+  </div>
+
+  <!-- 11 心得 -->
+  <div class="q">
+    <h2>11. 心得</h2>
+    <p>這次尋寶從 1 樓的報紙一路找到 12 樓的影音區。我先用館藏查詢系統查出每本書的索書號和樓層，再照著索書號到書架上找：ONE PIECE 在 11 樓漫畫區，碩士論文在 11 樓論文室，飢餓遊戲的 DVD 在 12 樓。</p>
+    <p>最可惜的是《鬼地方》，系統顯示書在館內，但我在 10 樓書架上找了很久都沒找到，只拍到同一位作者的《樓上的好人》。蔡康永的書和 DATABASE 的原文書則是電子書，用手機就能直接查到、線上閱讀。</p>
+    <p>這次學會了看索書號找書，也知道圖書館除了紙本書，還有電子書、電子期刊、DVD 和沙發區可以利用，下次找資料會先來圖書館。</p>
+    <div class="photos">
+      <img src="img/q11-1.jpg" alt="圖書館書庫"><img src="img/q11-2.jpg" alt="圖書館閱覽空間"><img src="img/q11-3.jpg" alt="圖書館內">
+    </div>
+  </div>
+
+</div>
+
+<!-- 結尾：再列一次分數 -->
+<footer class="w3-container w3-center w3-padding-32" style="background:#2b0a3d;color:#fff">
+  <p class="w3-large">電商二甲　王偉　4B455022</p>
+  <p>圖書館是好地方，入寶山千萬別空手而回～</p>
+</footer>
+
+</body>
+</html>
